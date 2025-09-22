@@ -1,0 +1,1 @@
+# eks_with_managed_nodes
